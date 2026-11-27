@@ -1,0 +1,18 @@
+[project]
+name = "before-kickoff"
+version = "0.1.0"
+description = "Football data collection and analysis tools."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+data-ingestion = "data_ingestion.football_data_co_uk.collect_history:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "data_ingestion"
+module-root = ""
