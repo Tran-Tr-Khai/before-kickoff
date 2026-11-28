@@ -4,10 +4,15 @@ version = "0.1.0"
 description = "Football data collection and analysis tools."
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "playwright>=1.65.2",
+]
 
 [project.scripts]
-data-ingestion = "data_ingestion.football_data_co_uk.collect_history:main"
+collect-season = "data_ingestion.football_data_co_uk.collect_season:main"
+collect-round = "data_ingestion.transfermarkt_api.collect_round:main"
+collect-game = "data_ingestion.transfermarkt_api.collect_game:main"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14"]

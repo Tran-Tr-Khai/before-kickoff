@@ -1,0 +1,70 @@
+{
+  "league": {
+    "code": "GB1",
+    "name": "Premier League"
+  },
+  "season": 2026,
+  "round": 12,
+  "matches": [
+    {
+      "id": "4899373",
+      "home_team": "Nottingham Forest",
+      "away_team": "Chelsea FC",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "4899371",
+      "home_team": "Leeds United",
+      "away_team": "Coventry City",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "4899372",
+      "home_team": "Manchester United",
+      "away_team": "Brentford FC",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "4899370",
+      "home_team": "Ipswich Town",
+      "away_team": "Aston Villa",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "4899368",
+      "home_team": "Everton FC",
+      "away_team": "Liverpool FC",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "4899366",
+      "home_team": "Brighton & Hove Albion",
+      "away_team": "Newcastle United",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "4899367",
+      "home_team": "Crystal Palace",
+      "away_team": "Hull City",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "4899369",
+      "home_team": "Fulham FC",
+      "away_team": "AFC Bournemouth",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "4899374",
+      "home_team": "Sunderland AFC",
+      "away_team": "Tottenham Hotspur",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "4899365",
+      "home_team": "Arsenal FC",
+      "away_team": "Manchester City",
+      "date": "2026-11-29"
+    }
+  ]
+}
