@@ -11,12 +11,15 @@ dependencies = [
 
 [project.scripts]
 collect-season = "data_ingestion.football_data_co_uk.collect_season:main"
-collect-round = "data_ingestion.transfermarkt_api.collect_round:main"
-collect-game = "data_ingestion.transfermarkt_api.collect_game:main"
+collect-round = "data_ingestion.transfermarkt.round.collect:main"
+collect-game = "data_ingestion.transfermarkt.game.collect:main"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14"]
 build-backend = "uv_build"
+
+[tool.uv]
+link-mode = "copy"
 
 [tool.uv.build-backend]
 module-name = "data_ingestion"
